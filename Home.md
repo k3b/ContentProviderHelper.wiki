@@ -13,3 +13,9 @@ Android uses
 as api to manage global accessable data (i.e. Images, Telephone-book, SMS, ...).
 
 App permissions are set generously to provide maximum compatibility.
+
+Program enhancements as merge-request are welcome.
+
+* Predefined content providers see https://github.com/k3b/ContentProviderHelper/blob/FDroid/app/src/main/res/values/arrays.xml
+* Granted permissions see https://github.com/k3b/ContentProviderHelper/blob/FDroid/app/src/main/AndroidManifest.xml
+* What's New: see https://github.com/k3b/ContentProviderHelper/wiki/History
