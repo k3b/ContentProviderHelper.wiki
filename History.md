@@ -1,13 +1,17 @@
 What's New
 ----------
 
-### v1.3.1: (Not release yet)
+### v1.3.2: (Not released yet)
+
+### v1.3.1.1: (In F-Droid appstore since 2017)
+
+### v1.3.1: (In F-Droid appstore since 2017)
 
 * fixed https://github.com/jenzz/ContentProviderHelper/issues/3: added permission MANAGE_DOCUMENTS to support com.google.android.apps.docs.storage
 * Implemented #4: added copy errormessage to clipboard if enabled in settings
 * added predefined content://media/external/file
 
-### v1.3.0: (In f-droid appstore since 2016-11-07)
+### v1.3.0: (In F-Droid appstore since 2016-11-07)
 
 * improvements: restore last used contentprovider+Fields in "on app load"
 * updated to gradle-2.14.1/build tools 24.0.2/java8/AndroidStudio-2.2
